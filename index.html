@@ -1,608 +1,1158 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Abdallah Awwad - Software Engineer Portfolio</title>
+    <meta content="" name="description" />
+    <meta content="" name="keywords" />
 
-<head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Abdallah Awwad - Software Engineer Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+  </head>
 
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <body class="index-page">
+    <header id="header" class="header dark-background d-flex flex-column">
+      <i class="header-toggle d-xl-none bi bi-list"></i>
 
-</head>
-
-<body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Abdallah Awwad</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://linkedin.com/in/abdallahawwad" class="linkedin" title="LinkedIn" target="_blank"><i class="bi bi-linkedin"></i></a>
-      <a href="https://github.com/Abdallah-Awwad" class="github" title="GitHub" target="_blank"><i class="bi bi-github"></i></a>
-      <a href="https://www.npmjs.com/~abdallah-awwad" class="npm" title="npm" target="_blank"><i class="bi bi-code-slash"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
-  </header>
-
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Abdallah Awwad</h2>
-        <p>I'm a <span class="typed" data-typed-items="Full-stack Software Engineer, Directus Expert, Open-source Contributor, Workflow Optimizer">Software Engineer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+      <div class="profile-img">
+        <img
+          src="assets/img/my-profile-img.jpg"
+          alt=""
+          class="img-fluid rounded-circle"
+        />
       </div>
 
-    </section><!-- /Hero Section -->
+      <a href="#" class="logo d-flex align-items-center justify-content-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">Abdallah Awwad</h1>
+      </a>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
+      <div class="social-links text-center">
+        <a
+          href="https://linkedin.com/in/abdallahawwad"
+          class="linkedin"
+          title="LinkedIn"
+          target="_blank"
+          ><i class="bi bi-linkedin"></i
+        ></a>
+        <a
+          href="https://github.com/Abdallah-Awwad"
+          class="github"
+          title="GitHub"
+          target="_blank"
+          ><i class="bi bi-github"></i
+        ></a>
+        <a
+          href="https://www.npmjs.com/~abdallah-awwad"
+          class="npm"
+          title="npm"
+          target="_blank"
+          ><i class="bi bi-code-slash"></i
+        ></a>
+      </div>
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>Full-stack software engineer passionate about building modular solutions with Directus. Open-source contributor, workflow optimizer, and Agile enthusiast, delivering applications people actually enjoy using.</p>
-      </div><!-- End Section Title -->
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li>
+            <a href="#hero" class="active"
+              ><i class="bi bi-house navicon"></i>Home</a
+            >
+          </li>
+          <li>
+            <a href="#about"><i class="bi bi-person navicon"></i> About</a>
+          </li>
+          <li>
+            <a href="#resume"
+              ><i class="bi bi-file-earmark-text navicon"></i> Resume</a
+            >
+          </li>
+          <li>
+            <a href="#portfolio"
+              ><i class="bi bi-images navicon"></i> Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="#services"
+              ><i class="bi bi-hdd-stack navicon"></i> Services</a
+            >
+          </li>
+          <li>
+            <a href="#contact"
+              ><i class="bi bi-envelope navicon"></i> Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <main class="main">
+      <!-- Hero Section -->
+      <section id="hero" class="hero section dark-background">
+        <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in" class="" />
 
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <h2>Abdallah Awwad</h2>
+          <p>
+            I'm a
+            <span
+              class="typed"
+              data-typed-items="Full-stack Software Engineer, Directus Expert, Open-source Contributor, Workflow Optimizer"
+              >Software Engineer</span
+            ><span
+              class="typed-cursor typed-cursor--blink"
+              aria-hidden="true"
+            ></span
+            ><span
+              class="typed-cursor typed-cursor--blink"
+              aria-hidden="true"
+            ></span>
+          </p>
+        </div>
+      </section>
+      <!-- /Hero Section -->
+
+      <!-- About Section -->
+      <section id="about" class="about section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>About</h2>
+          <p>
+            Full-stack software engineer passionate about building modular
+            solutions with Directus. Open-source contributor, workflow
+            optimizer, and Agile enthusiast, delivering applications people
+            actually enjoy using.
+          </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4 justify-content-center">
+            <div class="col-lg-4">
+              <img
+                src="assets/img/my-profile-img.jpg"
+                class="img-fluid"
+                alt=""
+              />
+            </div>
+            <div class="col-lg-8 content">
+              <h2>Full-stack Software Engineer &amp; Directus Expert.</h2>
+              <p class="fst-italic py-3">
+                Passionate about building modular solutions with Directus.
+                Open-source contributor, workflow optimizer, and Agile
+                enthusiast, delivering applications people actually enjoy using.
+                Always up for collaborative projects and a good headless
+                architecture conversation.
+              </p>
+              <div class="row">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>Email:</strong>
+                      <span>abdallahhawwad@gmail.com</span>
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>Phone:</strong> <span>+201120071335</span>
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>Education:</strong>
+                      <span>Bachelor of Computer Science</span>
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>Location:</strong> <span>Cairo, Egypt</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-lg-6">
+                  <ul>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>GitHub:</strong>
+                      <span
+                        ><a
+                          href="https://github.com/Abdallah-Awwad"
+                          target="_blank"
+                          >github.com/Abdallah-Awwad</a
+                        ></span
+                      >
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i> <strong>npm:</strong>
+                      <span
+                        ><a
+                          href="https://www.npmjs.com/~abdallah-awwad"
+                          target="_blank"
+                          >npmjs.com/~abdallah-awwad</a
+                        ></span
+                      >
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>LinkedIn:</strong>
+                      <span
+                        ><a
+                          href="https://linkedin.com/in/abdallahawwad"
+                          target="_blank"
+                          >linkedin.com/in/abdallahawwad</a
+                        ></span
+                      >
+                    </li>
+                    <li>
+                      <i class="bi bi-chevron-right"></i>
+                      <strong>Status:</strong>
+                      <span>Available for projects</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p class="py-3">
+                Currently leading a team of seven developers at DATA C, building
+                APIs, dashboards, and workflows while managing cloud deployment
+                and CI/CD pipelines. Passionate about creating scalable
+                solutions and contributing to the open-source community.
+              </p>
+            </div>
           </div>
-          <div class="col-lg-8 content">
-            <h2>Full-stack Software Engineer &amp; Directus Expert.</h2>
-            <p class="fst-italic py-3">
-              Passionate about building modular solutions with Directus. Open-source contributor, workflow optimizer, and Agile enthusiast, delivering applications people actually enjoy using. Always up for collaborative projects and a good headless architecture conversation.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
+        </div>
+      </section>
+      <!-- /About Section -->
+
+      <!-- Stats Section -->
+      <section id="stats" class="stats section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item">
+                <i class="bi bi-code-slash"></i>
+                <span
+                  data-purecounter-start="0"
+                  data-purecounter-end="8"
+                  data-purecounter-duration="1"
+                  class="purecounter"
+                ></span>
+                <p>
+                  <strong>Projects Completed</strong>
+                  <span>successful deliveries</span>
+                </p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
+
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item">
+                <i class="bi bi-github"></i>
+                <span
+                  data-purecounter-start="0"
+                  data-purecounter-end="15"
+                  data-purecounter-duration="1"
+                  class="purecounter"
+                ></span>
+                <p>
+                  <strong>Technologies</strong>
+                  <span>mastered and applied</span>
+                </p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
+
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item">
+                <i class="bi bi-people"></i>
+                <span
+                  data-purecounter-start="0"
+                  data-purecounter-end="7"
+                  data-purecounter-duration="1"
+                  class="purecounter"
+                ></span>
+                <p>
+                  <strong>Team Members</strong> <span>led and mentored</span>
+                </p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
+
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item">
+                <i class="bi bi-calendar-check"></i>
+                <span
+                  data-purecounter-start="0"
+                  data-purecounter-end="3"
+                  data-purecounter-duration="1"
+                  class="purecounter"
+                ></span>
+                <p>
+                  <strong>Years Experience</strong>
+                  <span>in software development</span>
+                </p>
+              </div>
+            </div>
+            <!-- End Stats Item -->
+          </div>
+        </div>
+      </section>
+      <!-- /Stats Section -->
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills section light-background">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Technical Skills</h2>
+          <p>
+            Comprehensive expertise in full-stack development, headless CMS, and
+            modern web technologies
+          </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row skills-content skills-animation">
+            <div class="col-lg-6">
+              <h4>Frontend Technologies</h4>
+              <div class="progress">
+                <span class="skill"
+                  ><span>HTML/CSS</span> <i class="val">95%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="95"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>JavaScript</span> <i class="val">90%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>Vue.js / Nuxt.js</span> <i class="val">85%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="85"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>Tailwind / Bootstrap</span>
+                  <i class="val">90%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+            </div>
+
+            <div class="col-lg-6">
+              <h4>Backend & DevOps</h4>
+              <div class="progress">
+                <span class="skill"
+                  ><span>Directus (Headless CMS)</span>
+                  <i class="val">95%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="95"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>PHP / REST API</span> <i class="val">85%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="85"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>PostgreSQL / MySQL</span> <i class="val">80%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="80"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"
+                  ><span>Docker / CI/CD</span> <i class="val">75%</i></span
+                >
+                <div class="progress-bar-wrap">
+                  <div
+                    class="progress-bar"
+                    role="progressbar"
+                    aria-valuenow="75"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  ></div>
+                </div>
+              </div>
+              <!-- End Skills Item -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Skills Section -->
+
+      <!-- Resume Section -->
+      <section id="resume" class="resume section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Resume</h2>
+          <p>
+            Professional experience in full-stack development, team leadership,
+            and open-source contributions
+          </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+              <h3 class="resume-title">Summary</h3>
+
+              <div class="resume-item pb-0">
+                <h4>Abdallah Awwad Zakaria</h4>
+                <p>
+                  <em
+                    >Full-stack software engineer passionate about building
+                    modular solutions with Directus. Open-source contributor,
+                    workflow optimizer, and Agile enthusiast, delivering
+                    applications people actually enjoy using.</em
+                  >
+                </p>
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>abdallahhawwad@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+201120071335</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Education:</strong> <span>Bachelor of Computer Science</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Cairo, Egypt</span></li>
+                  <li>Cairo, Egypt</li>
+                  <li>+201120071335</li>
+                  <li>abdallahhawwad@gmail.com</li>
                 </ul>
               </div>
-              <div class="col-lg-6">
+              <!-- End Resume Item -->
+
+              <h3 class="resume-title">Education</h3>
+              <div class="resume-item">
+                <h4>Bachelor of Computer Science</h4>
+                <h5>Graduated</h5>
+                <p><em>Cairo Higher Institute</em></p>
+                <p>
+                  Comprehensive computer science education with focus on
+                  software engineering principles, algorithms, and system
+                  design.
+                </p>
+              </div>
+              <!-- End Resume Item -->
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+              <h3 class="resume-title">Professional Experience</h3>
+              <div class="resume-item">
+                <h4>Software Engineer</h4>
+                <h5>Sep 2023 - Present</h5>
+                <p><em>DATA C, Cairo, Egypt</em></p>
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span>github.com/Abdallah-Awwad</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>npm:</strong> <span>npmjs.com/abdallah-awwad</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>LinkedIn:</strong> <span>linkedin.com/in/abdallahawwad</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Status:</strong> <span>Available for projects</span></li>
+                  <li>
+                    Lead a team of seven developers in building scalable
+                    applications and APIs
+                  </li>
+                  <li>
+                    Develop and maintain dashboards and workflows for enterprise
+                    clients
+                  </li>
+                  <li>
+                    Manage cloud deployment and CI/CD pipelines for production
+                    systems
+                  </li>
+                  <li>
+                    Build modular solutions using Directus headless CMS and
+                    modern web technologies
+                  </li>
+                  <li>
+                    Optimize development workflows and implement Agile
+                    methodologies
+                  </li>
                 </ul>
               </div>
-            </div>
-            <p class="py-3">
-              Currently leading a team of seven developers at DATA C, building APIs, dashboards, and workflows while managing cloud deployment and CI/CD pipelines. Passionate about creating scalable solutions and contributing to the open-source community.
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Stats Section -->
-    <section id="stats" class="stats section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-code-slash"></i>
-              <span data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects Completed</strong> <span>successful deliveries</span></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-github"></i>
-              <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Technologies</strong> <span>mastered and applied</span></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="7" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Team Members</strong> <span>led and mentored</span></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-calendar-check"></i>
-              <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Years Experience</strong> <span>in software development</span></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Stats Section -->
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Technical Skills</h2>
-        <p>Comprehensive expertise in full-stack development, headless CMS, and modern web technologies</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row skills-content skills-animation">
-
-          <div class="col-lg-6">
-            <h4>Frontend Technologies</h4>
-            <div class="progress">
-              <span class="skill"><span>HTML/CSS</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>JavaScript</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Vue.js / Nuxt.js</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Tailwind / Bootstrap</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
-          <div class="col-lg-6">
-            <h4>Backend & DevOps</h4>
-            <div class="progress">
-              <span class="skill"><span>Directus (Headless CMS)</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>PHP / REST API</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>PostgreSQL / MySQL</span> <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Docker / CI/CD</span> <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>Professional experience in full-stack development, team leadership, and open-source contributions</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
-
-            <div class="resume-item pb-0">
-              <h4>Abdallah Awwad Zakaria</h4>
-              <p><em>Full-stack software engineer passionate about building modular solutions with Directus. Open-source contributor, workflow optimizer, and Agile enthusiast, delivering applications people actually enjoy using.</em></p>
-              <ul>
-                <li>Cairo, Egypt</li>
-                <li>+201120071335</li>
-                <li>abdallahhawwad@gmail.com</li>
-              </ul>
-            </div><!-- End Resume Item -->
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelor of Computer Science</h4>
-              <h5>Graduated</h5>
-              <p><em>Cairo Higher Institute</em></p>
-              <p>Comprehensive computer science education with focus on software engineering principles, algorithms, and system design.</p>
-            </div><!-- End Resume Item -->
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Software Engineer</h4>
-              <h5>Sep 2023 - Present</h5>
-              <p><em>DATA C, Cairo, Egypt</em></p>
-              <ul>
-                <li>Lead a team of seven developers in building scalable applications and APIs</li>
-                <li>Develop and maintain dashboards and workflows for enterprise clients</li>
-                <li>Manage cloud deployment and CI/CD pipelines for production systems</li>
-                <li>Build modular solutions using Directus headless CMS and modern web technologies</li>
-                <li>Optimize development workflows and implement Agile methodologies</li>
-              </ul>
-            </div><!-- End Resume Item -->
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>Showcasing innovative projects built with modern technologies including Vue.js, Directus, and AI integration</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-platform">Platform</li>
-            <li data-filter=".filter-ai">AI Projects</li>
-            <li data-filter=".filter-healthcare">Healthcare</li>
-            <li data-filter=".filter-logistics">Logistics</li>
-          </ul><!-- End Portfolio Filters -->
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform">
-              <div class="portfolio-content h-100" onclick="window.location.href='data-c'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/data-c/datacenturies_logo.jpeg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>DATA C Internal Platform & Website</h4>
-                  <p>Vue.js, Nuxt.js, PostgreSQL, Docker</p>
-                  <a href="assets/img/portfolio/data-c/datacenturies_logo.jpeg" title="DATA C Platform" data-gallery="portfolio-gallery-platform" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="data-c" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
-              <div class="portfolio-content h-100" onclick="window.location.href='timetable-ai'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/timetable-ai/logo.webp" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Timetable AI Generator (SaaS)</h4>
-                  <p>JavaScript, OpenAI, SQLite</p>
-                  <a href="assets/img/portfolio/timetable-ai/logo.webp" title="Timetable AI" data-gallery="portfolio-gallery-ai" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="timetable-ai" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
-              <div class="portfolio-content h-100" onclick="window.location.href='match-ai'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Match AI</h4>
-                  <p>AI-powered matching system</p>
-                  <a href="assets/img/portfolio/branding-1.jpg" title="Match AI" data-gallery="portfolio-gallery-ai" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/match-ai" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-healthcare">
-              <div class="portfolio-content h-100" onclick="window.location.href='macrocare'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/macrocare/logo.png" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Macrocare Platform (Healthcare)</h4>
-                  <p>Healthcare management system</p>
-                  <a href="assets/img/portfolio/macrocare/logo.png" title="Macrocare Platform" data-gallery="portfolio-gallery-healthcare" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/macrocare" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-logistics">
-              <div class="portfolio-content h-100" onclick="window.location.href='logistics-erp'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/light-logistics/logo.png" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Logistics Management Platform (ERP)</h4>
-                  <p>Enterprise resource planning system</p>
-                  <a href="assets/img/portfolio/light-logistics/logo.png" title="Logistics Platform" data-gallery="portfolio-gallery-logistics" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/logistics-erp" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-healthcare">
-              <div class="portfolio-content h-100" onclick="window.location.href='hayah-caravan'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/hayah-caravan/logo.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Hayah Caravan Healthcare Information System (HIS)</h4>
-                  <p>Healthcare information management</p>
-                  <a href="assets/img/portfolio/hayah-caravan/logo.jpg" title="HIS System" data-gallery="portfolio-gallery-healthcare" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/hayah-caravan" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform">
-              <div class="portfolio-content h-100" onclick="window.location.href='i2-operators'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/i2-operators/i2-logo.avif" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>i2 Operators Website</h4>
-                  <p>Webflow CMS, Bootstrap, jQuery</p>
-                  <a href="assets/img/portfolio/i2-operators/i2-logo.avif" title="i2 Operators" data-gallery="portfolio-gallery-platform" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/i2-operators" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform">
-              <div class="portfolio-content h-100" onclick="window.location.href='pikaboom'" style="cursor: pointer;">
-                <img src="assets/img/portfolio/pikaboom/logo.jpeg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>PikaBoom</h4>
-                  <p>Innovative web platform</p>
-                  <a href="assets/img/portfolio/pikaboom/logo.jpeg" title="PikaBoom" data-gallery="portfolio-gallery-platform" class="glightbox preview-link" onclick="event.stopPropagation();"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio/pikaboom" title="More Details" class="details-link" onclick="event.stopPropagation();"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-
-
-
-
-          </div><!-- End Portfolio Container -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Portfolio Section -->
-
-    <!-- Services Section -->
-    <section id="services" class="services section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
-        <p>Comprehensive full-stack development services with expertise in modern web technologies and headless CMS solutions</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon flex-shrink-0"><i class="bi bi-code-slash"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">Full-Stack Development</a></h4>
-              <p class="description">Complete web application development using Vue.js, Nuxt.js, PHP, and modern JavaScript frameworks</p>
+              <!-- End Resume Item -->
             </div>
           </div>
-          <!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon flex-shrink-0"><i class="bi bi-database"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">Directus CMS Solutions</a></h4>
-              <p class="description">Expert implementation of headless CMS solutions with Directus for scalable and modular applications</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon flex-shrink-0"><i class="bi bi-robot"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">AI Integration</a></h4>
-              <p class="description">Integration of AI technologies including OpenAI APIs for intelligent applications and automated workflows</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon flex-shrink-0"><i class="bi bi-cloud-arrow-up"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">Cloud Deployment</a></h4>
-              <p class="description">Professional cloud deployment and CI/CD pipeline management for scalable production applications</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon flex-shrink-0"><i class="bi bi-people"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">Team Leadership</a></h4>
-              <p class="description">Leading development teams with Agile methodologies and workflow optimization for efficient project delivery</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
-            <div class="icon flex-shrink-0"><i class="bi bi-github"></i></div>
-            <div>
-              <h4 class="title"><a class="stretched-link">Open Source Contribution</a></h4>
-              <p class="description">Active contributor to open-source projects including Directus, Directus Official Docs, and AgencyOS</p>
-            </div>
-          </div><!-- End Service Item -->
-
         </div>
+      </section>
+      <!-- /Resume Section -->
 
-      </div>
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="portfolio section light-background">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Portfolio</h2>
+          <p>
+            Showcasing innovative projects built with modern technologies
+            including Vue.js, Directus, and AI integration
+          </p>
+        </div>
+        <!-- End Section Title -->
 
-    </section><!-- /Services Section -->
+        <div class="container">
+          <div
+            class="isotope-layout"
+            data-default-filter="*"
+            data-layout="masonry"
+            data-sort="original-order"
+          >
+            <ul
+              class="portfolio-filters isotope-filters"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-platform">Platform</li>
+              <li data-filter=".filter-ai">AI Projects</li>
+              <li data-filter=".filter-healthcare">Healthcare</li>
+              <li data-filter=".filter-logistics">Logistics</li>
+            </ul>
+            <!-- End Portfolio Filters -->
 
+            <div
+              class="row gy-4 isotope-container"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='data-c/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/data-c/datacenturies_logo.jpeg"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>DATA C Internal Platform & Website</h4>
+                    <p>Vue.js, Nuxt.js, PostgreSQL, Docker</p>
+                    <a
+                      href="assets/img/portfolio/data-c/datacenturies_logo.jpeg"
+                      title="DATA C Platform"
+                      data-gallery="portfolio-gallery-platform"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="data-c/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='timetable-ai/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/timetable-ai/logo.webp"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>Timetable AI Generator (SaaS)</h4>
+                    <p>JavaScript, OpenAI, SQLite</p>
+                    <a
+                      href="assets/img/portfolio/timetable-ai/logo.webp"
+                      title="Timetable AI"
+                      data-gallery="portfolio-gallery-ai"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="timetable-ai/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Get in touch with me directly via the contact methods below</p>
-      </div><!-- End Section Title -->
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='match-ai/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/branding-1.jpg"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>Match AI</h4>
+                    <p>AI-powered matching system</p>
+                    <a
+                      href="assets/img/portfolio/branding-1.jpg"
+                      title="Match AI"
+                      data-gallery="portfolio-gallery-ai"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="match-ai/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-healthcare"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='macrocare/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/macrocare/logo.png"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>Macrocare Platform (Healthcare)</h4>
+                    <p>Healthcare management system</p>
+                    <a
+                      href="assets/img/portfolio/macrocare/logo.png"
+                      title="Macrocare Platform"
+                      data-gallery="portfolio-gallery-healthcare"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="macrocare/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-        <div class="row justify-content-center">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-logistics"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='logistics-erp/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/light-logistics/logo.png"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>Logistics Management Platform (ERP)</h4>
+                    <p>Enterprise resource planning system</p>
+                    <a
+                      href="assets/img/portfolio/light-logistics/logo.png"
+                      title="Logistics Platform"
+                      data-gallery="portfolio-gallery-logistics"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="logistics-erp/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-          <div class="col-lg-10">
-            <div class="info-wrap text-center">
-              <div class="row gy-4 justify-content-center">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-healthcare"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='hayah-caravan/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/hayah-caravan/logo.jpg"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>Hayah Caravan Healthcare Information System (HIS)</h4>
+                    <p>Healthcare information management</p>
+                    <a
+                      href="assets/img/portfolio/hayah-caravan/logo.jpg"
+                      title="HIS System"
+                      data-gallery="portfolio-gallery-healthcare"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="hayah-caravan/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
 
-                <div class="col-lg-6 col-md-8">
-                  <div class="info-item d-flex justify-content-center" data-aos="fade-up" data-aos-delay="200">
-                    <i class="bi bi-whatsapp flex-shrink-0"></i>
-                    <div>
-                      <h3>WhatsApp</h3>
-                      <p><a href="https://wa.me/201120071335" target="_blank">+201120071335</a></p>
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='i2-operators/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/i2-operators/i2-logo.avif"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>i2 Operators Website</h4>
+                    <p>Webflow CMS, Bootstrap, jQuery</p>
+                    <a
+                      href="assets/img/portfolio/i2-operators/i2-logo.avif"
+                      title="i2 Operators"
+                      data-gallery="portfolio-gallery-platform"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="i2-operators/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-platform"
+              >
+                <div
+                  class="portfolio-content h-100"
+                  onclick="window.location.href='pikaboom/'"
+                  style="cursor: pointer"
+                >
+                  <img
+                    src="assets/img/portfolio/pikaboom/logo.jpeg"
+                    class="img-fluid"
+                    alt=""
+                  />
+                  <div class="portfolio-info">
+                    <h4>PikaBoom</h4>
+                    <p>Innovative web platform</p>
+                    <a
+                      href="assets/img/portfolio/pikaboom/logo.jpeg"
+                      title="PikaBoom"
+                      data-gallery="portfolio-gallery-platform"
+                      class="glightbox preview-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-zoom-in"></i
+                    ></a>
+                    <a
+                      href="pikaboom/"
+                      title="More Details"
+                      class="details-link"
+                      onclick="event.stopPropagation();"
+                      ><i class="bi bi-link-45deg"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <!-- End Portfolio Item -->
+            </div>
+            <!-- End Portfolio Container -->
+          </div>
+        </div>
+      </section>
+      <!-- /Portfolio Section -->
+
+      <!-- Services Section -->
+      <section id="services" class="services section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Services</h2>
+          <p>
+            Comprehensive full-stack development services with expertise in
+            modern web technologies and headless CMS solutions
+          </p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+          <div class="row gy-4">
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="icon flex-shrink-0">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">Full-Stack Development</a>
+                </h4>
+                <p class="description">
+                  Complete web application development using Vue.js, Nuxt.js,
+                  PHP, and modern JavaScript frameworks
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="icon flex-shrink-0">
+                <i class="bi bi-database"></i>
+              </div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">Directus CMS Solutions</a>
+                </h4>
+                <p class="description">
+                  Expert implementation of headless CMS solutions with Directus
+                  for scalable and modular applications
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="icon flex-shrink-0"><i class="bi bi-robot"></i></div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">AI Integration</a>
+                </h4>
+                <p class="description">
+                  Integration of AI technologies including OpenAI APIs for
+                  intelligent applications and automated workflows
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div class="icon flex-shrink-0">
+                <i class="bi bi-cloud-arrow-up"></i>
+              </div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">Cloud Deployment</a>
+                </h4>
+                <p class="description">
+                  Professional cloud deployment and CI/CD pipeline management
+                  for scalable production applications
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div class="icon flex-shrink-0"><i class="bi bi-people"></i></div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">Team Leadership</a>
+                </h4>
+                <p class="description">
+                  Leading development teams with Agile methodologies and
+                  workflow optimization for efficient project delivery
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+
+            <div
+              class="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="600"
+            >
+              <div class="icon flex-shrink-0"><i class="bi bi-github"></i></div>
+              <div>
+                <h4 class="title">
+                  <a class="stretched-link">Open Source Contribution</a>
+                </h4>
+                <p class="description">
+                  Active contributor to open-source projects including Directus,
+                  Directus Official Docs, and AgencyOS
+                </p>
+              </div>
+            </div>
+            <!-- End Service Item -->
+          </div>
+        </div>
+      </section>
+      <!-- /Services Section -->
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Contact</h2>
+          <p>Get in touch with me directly via the contact methods below</p>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <div class="info-wrap text-center">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6 col-md-8">
+                    <div
+                      class="info-item d-flex justify-content-center"
+                      data-aos="fade-up"
+                      data-aos-delay="200"
+                    >
+                      <i class="bi bi-whatsapp flex-shrink-0"></i>
+                      <div>
+                        <h3>WhatsApp</h3>
+                        <p>
+                          <a href="https://wa.me/201120071335" target="_blank"
+                            >+201120071335</a
+                          >
+                        </p>
+                      </div>
                     </div>
-                  </div><!-- End Info Item -->
-                </div>
+                    <!-- End Info Item -->
+                  </div>
 
-                <div class="col-lg-6 col-md-8">
-                  <div class="info-item d-flex justify-content-center" data-aos="fade-up" data-aos-delay="300">
-                    <i class="bi bi-envelope flex-shrink-0"></i>
-                    <div>
-                      <h3>Email</h3>
-                      <p><a href="mailto:abdallahhawwad@gmail.com">abdallahhawwad@gmail.com</a></p>
+                  <div class="col-lg-6 col-md-8">
+                    <div
+                      class="info-item d-flex justify-content-center"
+                      data-aos="fade-up"
+                      data-aos-delay="300"
+                    >
+                      <i class="bi bi-envelope flex-shrink-0"></i>
+                      <div>
+                        <h3>Email</h3>
+                        <p>
+                          <a href="mailto:abdallahhawwad@gmail.com"
+                            >abdallahhawwad@gmail.com</a
+                          >
+                        </p>
+                      </div>
                     </div>
-                  </div><!-- End Info Item -->
-                </div>
+                    <!-- End Info Item -->
+                  </div>
 
-                <div class="col-lg-6 col-md-8">
-                  <div class="info-item d-flex justify-content-center" data-aos="fade-up" data-aos-delay="400">
-                    <i class="bi bi-linkedin flex-shrink-0"></i>
-                    <div>
-                      <h3>LinkedIn</h3>
-                      <p><a href="https://linkedin.com/in/abdallahawwad" target="_blank">linkedin.com/in/abdallahawwad</a></p>
+                  <div class="col-lg-6 col-md-8">
+                    <div
+                      class="info-item d-flex justify-content-center"
+                      data-aos="fade-up"
+                      data-aos-delay="400"
+                    >
+                      <i class="bi bi-linkedin flex-shrink-0"></i>
+                      <div>
+                        <h3>LinkedIn</h3>
+                        <p>
+                          <a
+                            href="https://linkedin.com/in/abdallahawwad"
+                            target="_blank"
+                            >linkedin.com/in/abdallahawwad</a
+                          >
+                        </p>
+                      </div>
                     </div>
-                  </div><!-- End Info Item -->
-                </div>
+                    <!-- End Info Item -->
+                  </div>
 
-
-                <div class="col-lg-6 col-md-8">
-                  <div class="info-item d-flex justify-content-center" data-aos="fade-up" data-aos-delay="600">
-                    <i class="bi bi-discord flex-shrink-0"></i>
-                    <div>
-                      <h3>Discord</h3>
-                      <p><a href="https://discord.com/users/316228993127022592" target="_blank">abdallahawwad</a></p>
+                  <div class="col-lg-6 col-md-8">
+                    <div
+                      class="info-item d-flex justify-content-center"
+                      data-aos="fade-up"
+                      data-aos-delay="600"
+                    >
+                      <i class="bi bi-discord flex-shrink-0"></i>
+                      <div>
+                        <h3>Discord</h3>
+                        <p>
+                          <a
+                            href="https://discord.com/users/316228993127022592"
+                            target="_blank"
+                            >abdallahawwad</a
+                          >
+                        </p>
+                      </div>
                     </div>
-                  </div><!-- End Info Item -->
+                    <!-- End Info Item -->
+                  </div>
                 </div>
-
               </div>
             </div>
           </div>
-
         </div>
+      </section>
+      <!-- /Contact Section -->
+    </main>
 
-      </div>
+    <!-- Scroll Top -->
+    <a
+      href="#"
+      id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
 
-    </section><!-- /Contact Section -->
+    <!-- Preloader -->
+    <div id="preloader"></div>
 
-  </main>
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-</body>
-
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
 </html>
